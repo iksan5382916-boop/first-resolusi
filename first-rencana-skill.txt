@@ -4,3 +4,4 @@ Rencana upgrade skill 1 thn ke-depan
  *ES6
 -DATABASE
  *MYSQL
+-Fundamental
