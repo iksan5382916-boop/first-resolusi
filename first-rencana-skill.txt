@@ -3,6 +3,7 @@ Rencana upgrade skill 1 thn ke-depan
 -JAVASCRIPT
  *ES6
  ^ Vue
+ ^ React
 -DATABASE
  *MYSQL
  ^ Laravel
