@@ -7,5 +7,5 @@ Rencana upgrade skill 1 thn ke-depan
 -DATABASE
  *MYSQL
  ^ Laravel
--Fundamental
 -Python
+
