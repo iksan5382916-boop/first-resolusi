@@ -1,0 +1,4 @@
+Rencana upgrade skill 1 thn ke-depan
+-API
+-JAVASCRIPT
+-DATABASE
