@@ -3,5 +3,5 @@ My Resolusi
 -upgrade skill database
 -finishing portof
 -backend & prontand
--development
+-API
 -colaboration
