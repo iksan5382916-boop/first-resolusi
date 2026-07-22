@@ -2,9 +2,10 @@ Rencana upgrade skill 1 thn ke-depan
 -API
 -JAVASCRIPT
  *ES6
- ^ Angular
+ ^ Vue
  ^ React
 -DATABASE
  *MYSQL
  ^ Laravel
+-Python
 
